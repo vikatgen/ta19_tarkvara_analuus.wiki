@@ -2,13 +2,19 @@
 # Juuksurisalongi infosüsteem
 
 ## Projekti kirjeldus
-* Broneeringuajad
-* Tööjõu haldamine
-* Töökohtade haldamine
+* Broneeringuajad - 1
+* Tööjõu haldamine - 1
+* Töökohtade haldamine - 1
 * Töövahendite haldamine
 * E-pood (toodete müük - laohaldus)
-* Pakutavate teenuste haldamine
+* Pakutavate teenuste haldamine - 1
 * Maaklerteenuse tugi (API)
 * Maksesüsteem
+* Meeldetuletuste saatmine kliendile
+
+## Kasutajalood - 
+* Klient - soovib aega broneerida.
+* Süsteemiadmin - haldab keskkonda.
+* Juuksur
 
 
