@@ -4,6 +4,7 @@
 ## Projekti kirjeldus
 * Broneeringuajad - 1
 * Tööjõu haldamine - 1
+* Tööaja haldamine
 * Töökohtade haldamine - 1
 * Töövahendite haldamine
 * E-pood (toodete müük - laohaldus)
